@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transportes - Luiggi Moretti</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel" aria-label="Planificador de ruta">
+        <h1>Planificador de ruta - Empresa Agrícola San Juan</h1>
+
+        <form id="route-form">
+          <label for="origin">
+            Origen
+            <input
+              id="origin"
+              value="Calle 14, San Isidro, Tumbes"
+              autocomplete="street-address"
+              spellcheck="false"
+            />
+          </label>
+
+          <label for="destination">
+            Destino
+            <input
+              id="destination"
+              value="Piura"
+              autocomplete="street-address"
+              spellcheck="false"
+            />
+          </label>
+
+          <button id="calculate" type="submit">Calcular ruta</button>
+          <p id="status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <div id="map" aria-label="Mapa de la ruta"></div>
+    </main>
+
+    <script src="app.js"></script>
+    <script
+      src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAeobkGn2MBQZvT3_eLZNU0Jl8WxMHSNNI&libraries=places&callback=initApp"
+      async
+      defer
+    ></script>
+  </body>
+</html>
